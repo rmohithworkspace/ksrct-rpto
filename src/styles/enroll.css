@@ -7,12 +7,7 @@
 }
 
 /* Banner */
-.enroll-banner {
-  background: linear-gradient(120deg, #061d49, #0756a4);
-  color: #ffffff;
-  padding: 35px 20px;
-  text-align: center;
-}
+
 
 .enroll-banner span {
   color: #ed922f;
@@ -487,5 +482,48 @@
 
   .enroll-card-body {
     padding: 22px 19px;
+  }
+}
+/* Enroll Secondary Navigation */
+.enroll-subnav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(6, 29, 73, 0.06);
+}
+
+.enroll-subnav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  min-height: 58px;
+  padding: 18px 24px;
+}
+
+.enroll-subnav a {
+  color: #061d49;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 8px 4px;
+  transition: color 0.2s ease;
+}
+
+.enroll-subnav a:hover {
+  color: #ed922f;
+}
+
+@media (max-width: 700px) {
+  .enroll-subnav-container {
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .enroll-subnav a {
+    font-size: 12px;
   }
 }

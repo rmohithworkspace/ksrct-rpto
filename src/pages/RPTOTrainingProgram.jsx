@@ -3,8 +3,14 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/training-program.css';
 import '../styles/rpto-home.css';
+import TrainingSchedule from "../components/TrainingSchedule";
 
 export default function TrainingProgram() {
+  const sections = [
+  { label: 'Course Categories', id: 'course-categories' },
+  { label: 'Day-wise Syllabus', id: 'day-wise-syllabus' },
+  { label: 'Why Choose Our RPTO?', id: 'why-choose-us' },
+];
     const features = [
     {
       title: 'Professional Drone Training',
@@ -53,9 +59,20 @@ export default function TrainingProgram() {
 
   return (
     <main className="training-program-page">
+      <nav className="about-subnav">
+  <div className="container about-subnav-container">
+    {sections.map((section) => (
+      <a key={section.id} href={`#${section.id}`}>
+        {section.label}
+      </a>
+    ))}
 
+    <a href="/rpto/enroll">Enroll Now</a>
+  </div>
+</nav>
 
-      <section className="training-courses-section">
+      <section id="course-categories" className="training-courses-section">
+      
         <div className="container">
 
           <div className="training-page-heading">
@@ -92,53 +109,46 @@ export default function TrainingProgram() {
 
       
 
-<section className="training-schedule-section">
-  <div className="container">
 
+<section id="day-wise-syllabus" className="training-schedule-section">
+  <div className="container">
     <div className="training-page-heading">
       <h2>Day-wise Training Schedule</h2>
-      <p>Explore the schedule for each training category.</p>
+      <p>Explore the syllabus for each training category.</p>
     </div>
 
-    {/* Small Category */}
-    <div id="small-schedule" className="training-schedule-group">
-      <h3>Small Category Training – 5 Days</h3>
-      <ul>
-        <li><strong>Days 1 & 2:</strong> Theory Classes</li>
-        <li><strong>Day 3:</strong> Theory Examination, Simulator Training and Simulator Examination</li>
-        <li><strong>Days 4 & 5:</strong> Small Drone Flying and Flying Test</li>
-      </ul>
-    </div>
+    {/* SMALL CATEGORY */}
+    <TrainingSchedule
+      id="small-schedule"
+      title="Small Category Training"
+      duration={5}
+      category="small"
+    />
 
-    {/* Medium Category */}
-    <div id="medium-schedule" className="training-schedule-group">
-      <h3>Medium Category Training – 5 Days</h3>
-      <ul>
-        <li><strong>Days 1 & 2:</strong> Theory Classes</li>
-        <li><strong>Day 3:</strong> Theory Examination, Simulator Training and Simulator Examination</li>
-        <li><strong>Days 4 & 5:</strong> Medium Drone Flying and Flying Test</li>
-      </ul>
-    </div>
+    {/* MEDIUM CATEGORY */}
+    <TrainingSchedule
+      id="medium-schedule"
+      title="Medium Category Training"
+      duration={5}
+      category="medium"
+    />
 
-    {/* Combined Category */}
-    <div id="combined-schedule" className="training-schedule-group">
-      <h3>Small + Medium Category Training – 7 Days</h3>
-      <ul>
-        <li><strong>Days 1 & 2:</strong> Theory Classes</li>
-        <li><strong>Day 3:</strong> Theory Examination, Simulator Training and Simulator Examination</li>
-        <li><strong>Days 4 & 5:</strong> Small Drone Flying and Flying Test</li>
-        <li><strong>Days 6 & 7:</strong> Medium Drone Flying and Flying Test</li>
-      </ul>
-    </div>
+    {/* COMBINED CATEGORY */}
+    <TrainingSchedule
+      id="combined-schedule"
+      title="Small + Medium Category Training"
+      duration={7}
+      category="combined"
+    />
 
     <div className="training-syllabus-note">
-      <strong>Syllabus Reference:</strong> DTA 2 – 2022
+      <strong>Syllabus Reference:</strong> DGCA Drone Training Circular 02 of 2022
     </div>
-
   </div>
 </section>
 
-<section className="rpto-why-section">
+
+<section id="why-choose-us" className="rpto-why-section">
   <div className="container">
 
     <div className="rpto-why-heading">

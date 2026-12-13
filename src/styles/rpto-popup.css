@@ -1,0 +1,233 @@
+
+.rpto-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 17, 39, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.rpto-popup {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* Close button */
+
+.rpto-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  color: #142f61;
+  background: #ffffff;
+  border: none;
+  border-radius: 50%;
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Left information panel */
+
+.rpto-popup-info {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 530px;
+  padding: 35px 27px;
+  color: #ffffff;
+  background:
+    linear-gradient(rgba(5, 24, 57, 0.82), rgba(5, 24, 57, 0.9)),
+    url('/images/drone-training.jpg') center / cover no-repeat;
+}
+
+.rpto-popup-info-content {
+  position: relative;
+  z-index: 1;
+}
+
+.rpto-popup-label,
+.rpto-popup-form-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #ed922f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.rpto-popup-info h2 {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.rpto-popup-info p {
+  color: #e4eaf4;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.rpto-popup-info ul {
+  display: grid;
+  gap: 14px;
+  margin: 25px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rpto-popup-info li {
+  position: relative;
+  padding-left: 23px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.rpto-popup-info li::before {
+  position: absolute;
+  left: 0;
+  color: #ed922f;
+  content: "✓";
+  font-weight: 900;
+}
+
+.rpto-popup-info a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 16px;
+  color: #ffffff;
+  background: #ed922f;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* Right enquiry form */
+
+.rpto-popup-form-panel {
+  padding: 32px 30px 25px;
+  background: #ffffff;
+}
+
+.rpto-popup-form-panel h2 {
+  margin: 0 0 7px;
+  color: #061d49;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.rpto-popup-form-panel > p {
+  margin: 0 0 18px;
+  color: #68758a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.rpto-popup-field {
+  margin-bottom: 12px;
+}
+
+.rpto-popup-field label {
+  display: block;
+  margin-bottom: 5px;
+  color: #142f61;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.rpto-popup-field input,
+.rpto-popup-field select,
+.rpto-popup-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 10px;
+  color: #142f61;
+  background: #f8f9fc;
+  border: 1px solid #d8deea;
+  border-radius: 5px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.rpto-popup-field textarea {
+  min-height: 55px;
+  resize: vertical;
+}
+
+.rpto-popup-field input:focus,
+.rpto-popup-field select:focus,
+.rpto-popup-field textarea:focus {
+  border-color: #142f61;
+  box-shadow: 0 0 0 2px rgba(20, 47, 97, 0.08);
+}
+
+.rpto-popup-submit {
+  width: 100%;
+  min-height: 40px;
+  margin-top: 4px;
+  color: #ffffff;
+  background: #061d49;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rpto-popup-submit:hover {
+  background: #ed922f;
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+  .rpto-popup-overlay {
+    padding: 12px;
+  }
+
+  .rpto-popup {
+    grid-template-columns: 1fr;
+    max-height: 92vh;
+  }
+
+  .rpto-popup-info {
+    min-height: auto;
+    padding: 28px 22px;
+  }
+
+  .rpto-popup-info h2 {
+    font-size: 23px;
+  }
+
+  .rpto-popup-info ul {
+    gap: 8px;
+    margin: 15px 0;
+  }
+
+  .rpto-popup-form-panel {
+    padding: 25px 22px;
+  }
+}

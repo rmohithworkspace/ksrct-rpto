@@ -29,14 +29,7 @@ export default function News() {
   return (
     <main className="news-page">
 
-      {/* Page Banner */}
-      <section className="news-banner">
-        <div className="container">
-          
-          <h1>News & Updates</h1>
-          <p>Stories, announcements and insights from our RPTO.</p>
-        </div>
-      </section>
+      
 
       {/* Category Navigation */}
       <nav className="news-subnav">

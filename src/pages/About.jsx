@@ -5,26 +5,16 @@ import '../styles/about.css';
 export default function About() {
   const sections = [
     { label: 'About RPTO', id: 'about-rpto' },
-    { label: '5 TN Air Sqn NCC', id: 'about-ncc' },
     { label: 'Vision & Mission', id: 'vision-mission' },
     { label: 'Achievements', id: 'achievements' },
     { label: 'Public Disclosure', id: 'public-disclosure' },
-    { label: 'Training Approach', id: 'training-approach' },
+    { label: 'Infrastructure', id: 'infrastructure' },
   ];
 
   return (
     <main className="about-page">
 
-      {/* Page Banner */}
-      <section className="about-banner">
-        <div className="container">
-          
-          <h1>About Our RPTO</h1>
-          <p>
-            Remote Pilot Training Organisation
-          </p>
-        </div>
-      </section>
+     
 
       {/* Secondary Section Navigation */}
       <nav className="about-subnav">
@@ -37,84 +27,66 @@ export default function About() {
         </div>
       </nav>
 
-      {/* About RPTO */}
       <section id="about-rpto" className="about-intro-section about-anchor">
-        <div className="container">
-          <span className="about-section-label">
-            ABOUT THE ORGANISATION
-          </span>
+  <div className="container">
+    <div className="about-section-heading">
+      <h2>About RPTO</h2>
+    </div>
 
-          <h2>Remote Pilot Training Organisation</h2>
+    <div className="about-intro-content">
+      <p>
+        The Remote Pilot Training Organisation (RPTO) at K.S. Rangasamy
+        College of Technology is established to provide structured training
+        in remotely piloted aircraft systems. It focuses on developing
+        theoretical knowledge, practical flying skills and awareness of
+        safe drone operations through a structured training programme.
+      </p>
 
-          <p>
-            The Remote Pilot Training Organisation (RPTO) is an
-            initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy
-            College of Technology.
-          </p>
-
-          <p>
-            It aims to provide structured training in remotely
-            piloted aircraft systems and develop knowledge,
-            practical skills and awareness of safe drone operations.
-          </p>
-        </div>
-      </section>
-
-      {/* About NCC */}
-      <section id="about-ncc" className="about-ncc-section about-anchor">
-        <div className="container">
-          <span className="about-section-label">OUR NCC UNIT</span>
-          <h2>5 TN Air Sqn Tech NCC</h2>
-
-          <p>
-            The RPTO initiative is associated with 5 TN Air Sqn
-            Tech NCC, Salem, bringing together the NCC Air Wing
-            and drone training activities.
-          </p>
-        </div>
-      </section>
+      <p>
+        5 TN Air Sqn Tech NCC, Salem, is the NCC Air Wing unit associated
+        with this initiative. Through this collaboration, the unit brings
+        NCC and drone training activities together, providing an opportunity
+        to develop knowledge and practical skills in remotely piloted
+        aircraft operations.
+      </p>
+    </div>
+  </div>
+</section>
 
       {/* Vision Mission Objectives */}
       <section id="vision-mission" className="about-vision-section about-anchor">
-        <div className="container">
-          <div className="about-section-heading">
-            <span className="about-section-label">OUR DIRECTION</span>
-            <h2>Vision, Mission & Objectives</h2>
-          </div>
+  <div className="container">
+    <div className="about-section-heading">
+      <span className="about-section-label">OUR DIRECTION</span>
+      <h2>Vision & Mission</h2>
+    </div>
 
-          <div className="about-vmo-grid">
+    <div className="about-vmo-grid">
+      <article className="about-vmo-card">
+        <span>01</span>
+        <h3>Our Vision</h3>
+        <p>
+          To develop pioneering drone technology and quality drone pilots
+          to make India self-reliant for implementing the concept of
+          “One Village One Drone System”, thereby ensuring that drone
+          technology reaches the masses.
+        </p>
+      </article>
 
-            <article className="about-vmo-card">
-              <span>01</span>
-              <h3>Our Vision</h3>
-              <p>
-                To be updated with the officially approved
-                vision statement of the RPTO.
-              </p>
-            </article>
-
-            <article className="about-vmo-card">
-              <span>02</span>
-              <h3>Our Mission</h3>
-              <p>
-                To be updated with the officially approved
-                mission statement of the RPTO.
-              </p>
-            </article>
-
-            <article className="about-vmo-card">
-              <span>03</span>
-              <h3>Our Objectives</h3>
-              <ul>
-                <li>Develop knowledge of drone technology.</li>
-                <li>Build practical remote pilot skills.</li>
-                <li>Promote safe drone operations.</li>
-              </ul>
-            </article>
-
-          </div>
-        </div>
-      </section>
+      <article className="about-vmo-card">
+        <span>02</span>
+        <h3>Our Mission</h3>
+        <p>
+          Our continuing mission is to generate the best-in-the-world
+          Remote Pilot Instructors and Remote Pilots through the safest
+          and highest-quality training, by following the rules and
+          regulations of DGCA, Ministry of Civil Aviation,
+          Government of India.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
 
       
       {/* Achievements */}
@@ -212,51 +184,76 @@ export default function About() {
         </div>
       </section>
 
-      {/* Training Approach */}
-      <section id="training-approach" className="about-training-section about-anchor">
-        <div className="container">
-          <div className="about-section-heading">
-            <span className="about-section-label">
-              OUR TRAINING APPROACH
-            </span>
-            <h2>How We Train</h2>
-            <p>
-              A structured approach to developing remote pilot skills.
-            </p>
-          </div>
+      
+<section id="infrastructure" className="about-infrastructure-section about-anchor">
+  <div className="container">
+    <div className="about-section-heading">
+      <span className="about-section-label">OUR FACILITIES</span>
+      <h2>RPTO Infrastructure</h2>
+      <p>
+        Explore the facilities that support our remote pilot training activities.
+      </p>
+    </div>
 
-          <div className="about-training-grid">
-
-            <article className="about-training-card">
-              <span>01</span>
-              <h3>Theory Classes</h3>
-              <p>
-                Classroom-based learning and theoretical
-                understanding of drone operations.
-              </p>
-            </article>
-
-            <article className="about-training-card">
-              <span>02</span>
-              <h3>Simulator Training</h3>
-              <p>
-                Simulator-based practice to develop
-                familiarity with drone flight controls.
-              </p>
-            </article>
-
-            <article className="about-training-card">
-              <span>03</span>
-              <h3>UAS Practical Training</h3>
-              <p>
-                Practical drone flying experience and
-                flying assessments.
-              </p>
-            </article>
-
-          </div>
+    <div className="about-infrastructure-list">
+      <article className="about-infrastructure-item">
+        <div className="about-infrastructure-image">
+          <img src="/images/infrastructure-classroom.jpg" alt="RPTO Classroom" />
         </div>
-      </section>
+        <div className="about-infrastructure-content">
+          <span>01</span>
+          <h3>RPTO Classroom</h3>
+          <p>Details about the RPTO classroom and its learning facilities will be added here.</p>
+        </div>
+      </article>
+
+      <article className="about-infrastructure-item reverse">
+        <div className="about-infrastructure-image">
+          <img src="/images/infrastructure-flying-area.jpg" alt="Drone Flying Area" />
+        </div>
+        <div className="about-infrastructure-content">
+          <span>02</span>
+          <h3>Drone Flying Area</h3>
+          <p>Details about the designated flying area and practical training facilities will be added here.</p>
+        </div>
+      </article>
+
+      <article className="about-infrastructure-item">
+        <div className="about-infrastructure-image">
+          <img src="/images/infrastructure-simulator.jpg" alt="Simulator Training Facility" />
+        </div>
+        <div className="about-infrastructure-content">
+          <span>03</span>
+          <h3>Simulator Training Facility</h3>
+          <p>Details about the simulator facility and training arrangements will be added here.</p>
+        </div>
+      </article>
+
+      <article className="about-infrastructure-item reverse">
+        <div className="about-infrastructure-image">
+          <img src="/images/infrastructure-drone-equipment.jpg" alt="Drone Equipment" />
+        </div>
+        <div className="about-infrastructure-content">
+          <span>04</span>
+          <h3>Drone Equipment</h3>
+          <p>Details about the drones and associated training equipment will be added here.</p>
+        </div>
+      </article>
+
+      <article className="about-infrastructure-item">
+        <div className="about-infrastructure-image">
+          <img src="/images/infrastructure-practical-training.jpg" alt="Practical Training Facility" />
+        </div>
+        <div className="about-infrastructure-content">
+          <span>05</span>
+          <h3>Practical Training Facilities</h3>
+          <p>Details about the practical training facilities will be added here.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 
     </main>
   );

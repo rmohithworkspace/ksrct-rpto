@@ -15,17 +15,15 @@ const courses = [
     subtitle:
       'Professional training in small category remotely piloted aircraft operations.',
     curriculum: [
-      'Theory Classes',
-      'Theory Examination',
-      'Simulator Training',
-      'Simulator Examination',
-      'Small Drone Flying',
-      'Small Drone Flying Test',
-    ],
+  'Day 1: Theory Classes',
+  'Day 2: Theory Classes',
+  'Day 3: Theory Examination, Simulator Training and Simulator Examination',
+  'Day 4: Small Drone Flying',
+  'Day 5: Small Drone Flying and Flying Test',
+],
     fees: {
-      general: 'TBC',
-      students: 'TBC',
-    },
+  amount: '₹12,000',
+},
   },
   {
     number: '02',
@@ -35,17 +33,15 @@ const courses = [
     subtitle:
       'Professional training in medium category remotely piloted aircraft operations.',
     curriculum: [
-      'Theory Classes',
-      'Theory Examination',
-      'Simulator Training',
-      'Simulator Examination',
-      'Medium Drone Flying',
-      'Medium Drone Flying Test',
-    ],
+  'Day 1: Theory Classes',
+  'Day 2: Theory Classes',
+  'Day 3: Theory Examination, Simulator Training and Simulator Examination',
+  'Day 4: Medium Drone Flying',
+  'Day 5: Medium Drone Flying and Flying Test',
+],
     fees: {
-      general: 'TBC',
-      students: 'TBC',
-    },
+  amount: '₹17,000',
+},
   },
   {
     number: '03',
@@ -55,17 +51,17 @@ const courses = [
     subtitle:
       'Combined training programme covering small and medium drone operations.',
     curriculum: [
-      'Theory Classes',
-      'Theory Examination',
-      'Simulator Training',
-      'Simulator Examination',
-      'Small Drone Flying and Test',
-      'Medium Drone Flying and Test',
-    ],
+  'Day 1: Theory Classes',
+  'Day 2: Theory Classes',
+  'Day 3: Theory Examination, Simulator Training and Simulator Examination',
+  'Day 4: Small Drone Flying',
+  'Day 5: Small Drone Flying and Flying Test',
+  'Day 6: Medium Drone Flying',
+  'Day 7: Medium Drone Flying and Flying Test',
+],
     fees: {
-      general: 'TBC',
-      students: 'TBC',
-    },
+  amount: '₹24,000',
+},
   },
 ];
 
@@ -73,62 +69,62 @@ const courses = [
   return (
     <main className="enroll-page">
 
-      {/* Page Banner */}
-      <section className="enroll-banner">
-        <div className="container">
-          
-          <h1>Enrol in RPTO Training</h1>
-          <p>
-            Take the next step towards learning remotely piloted
-            aircraft operations.
-          </p>
-        </div>
-      </section>
+      {/* Secondary Section Navigation */}
+<nav className="enroll-subnav">
+  <div className="container enroll-subnav-container">
+    <a href="#eligibility">Eligibility Criteria</a>
+    <a href="#requirements">Registration Requirements</a>
+    <a href="#courses">Courses & Fees</a>
+    <a href="#courses">Register Now</a>
+  </div>
+</nav>
 
 {/* Eligibility Criteria */}
-<section className="enroll-eligibility-section">
+{/* Eligibility Criteria */}
+<section id="eligibility" className="enroll-eligibility-section">
   <div className="container">
     <div className="enroll-heading">
       <h2>Eligibility Criteria</h2>
-      <p>
-        Eligibility details for candidates interested in RPTO training.
-      </p>
+      <p>Check the eligibility requirements before applying for RPTO training.</p>
     </div>
 
     <div className="enroll-notice">
-      <strong>Eligibility Information</strong>
+      <strong>Eligibility to Apply</strong>
       <p>
-        Official eligibility criteria will be updated here
-        after confirmation by the RPTO.
+        Minimum 18 years of age, shall have knowledge of English,
+        and must have passed the 10th class or its equivalent examination.
       </p>
     </div>
   </div>
 </section>
 
 {/* Requirements */}
-<section className="enroll-requirements-section">
+{/* Requirements for Registration */}
+<section id="requirements" className="enroll-requirements-section">
   <div className="container">
     <div className="enroll-heading">
       <h2>Requirements for Registration</h2>
-      <p>
-        Details of the documents and other requirements
-        will be published here.
-      </p>
+      <p>Keep the following documents ready before filling out the online application form.</p>
     </div>
 
     <div className="enroll-notice">
-      <strong>Registration Requirements</strong>
-      <p>
-        The official list of required documents and
-        registration details will be updated soon.
-      </p>
+      <ul>
+        <li>Passport (Required)</li>
+        <li>Scanned copy of passport-size photograph</li>
+        <li>Scanned copy of Aadhaar ID</li>
+        <li>Scanned copy of ID proof (PAN Card / Voter ID / Driving License)</li>
+        <li>Scanned copy of 10th pass certificate or mark sheet</li>
+        <li>Scanned copy of higher qualification certificate</li>
+        <li>Scanned copy of College ID card (only for student category)</li>
+        <li>Scanned copy of Bonafide certificate (only for student category)</li>
+      </ul>
     </div>
   </div>
 </section>
 
       
 {/* Course Selection */}
-<section className="enroll-courses-section">
+<section id="courses" className="enroll-courses-section">
   <div className="container">
 
     <div className="enroll-heading">
@@ -171,34 +167,23 @@ const courses = [
             <ul className="enroll-curriculum-list">
               {course.curriculum.map((item, index) => (
                 <li key={index}>
-                  <span className="enroll-curriculum-number">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
-                  <span>{item}</span>
-                </li>
+  <span>{item}</span>
+</li>
               ))}
             </ul>
 
             {/* Course Fees */}
             <div className="enroll-fee-section">
-              <h4>Course Fee</h4>
+  <h4>Course Fee</h4>
 
-              <div className="enroll-fee-grid">
-                <div className="enroll-fee-box">
-                  <span>General</span>
-                  <strong>{course.fees.general}</strong>
-                </div>
+  <div className="enroll-fee-box">
+    <strong>{course.fees.amount}</strong>
+  </div>
 
-                <div className="enroll-fee-box">
-                  <span>Students</span>
-                  <strong>{course.fees.students}</strong>
-                </div>
-              </div>
-
-              <p className="enroll-fee-note">
-                Official fee details will be updated after confirmation.
-              </p>
-            </div>
+  <p className="enroll-fee-note">
+  18% GST and accommodation charges are additional.
+</p>
+</div>
 
             {/* Registration Button */}
             <a

@@ -188,3 +188,122 @@ cursor: pointer;
     padding: 45px 0;
   }
 }
+
+/* DAY-WISE TRAINING SCHEDULE */
+
+.training-schedule-group {
+  background: #ffffff;
+  border: 1px solid #e1e7ef;
+  border-left: 4px solid #ed922f;
+  border-radius: 10px;
+  padding: 28px;
+  margin: 35px 0;
+  box-shadow: 0 5px 18px rgba(6, 29, 73, 0.06);
+  scroll-margin-top: 110px;
+}
+
+.training-schedule-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.training-schedule-title h3 {
+  color: #061d49;
+  font-size: 23px;
+  margin: 0;
+}
+
+.training-schedule-title span {
+  background: #fff2e3;
+  color: #c87519;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.training-day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e1e7ef;
+  padding-bottom: 15px;
+}
+
+.training-day-tabs button {
+  border: 1px solid #0866cc;
+  background: #ffffff;
+  color: #0866cc;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.training-day-tabs button:hover,
+.training-day-tabs button.active {
+  background: #0866cc;
+  color: #ffffff;
+}
+
+.training-day-content {
+  background: #f4f7fb;
+  border-radius: 8px;
+  padding: 24px;
+  min-height: 150px;
+}
+
+.training-day-content h4 {
+  color: #061d49;
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+.training-day-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.training-day-content li {
+  color: #536174;
+  font-size: 15px;
+  line-height: 1.7;
+  padding: 7px 0 7px 25px;
+  position: relative;
+}
+
+.training-day-content li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #0866cc;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .training-schedule-group {
+    padding: 18px;
+  }
+
+  .training-schedule-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .training-day-tabs button {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .training-day-content {
+    padding: 17px;
+  }
+}

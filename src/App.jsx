@@ -1,5 +1,5 @@
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   BrowserRouter,
   Routes,
@@ -19,6 +19,8 @@ import Enroll from './pages/Enroll';
 import About from './pages/About';
 import OrganizationChart from './pages/OrganizationChart';
 import News from './pages/News';
+import StudentLogin from './pages/StudentLogin';
+import RPTOEnquiryPopup from './components/RPTOEnquiryPopup';
 
 // Styles
 import './styles/global.css';
@@ -47,6 +49,24 @@ function ScrollToTop() {
   return null;
 }
 
+function PopupOnNavigation() {
+  const { pathname } = useLocation();
+  const [isOpen, setIsOpen] = useState(true);
+
+  const shouldShowPopup =
+    pathname === '/rpto' || pathname === '/rpto/enroll';
+
+  useEffect(() => {
+    setIsOpen(true);
+  }, [pathname]);
+
+  if (!shouldShowPopup || !isOpen) return null;
+
+  return (
+    <RPTOEnquiryPopup onClose={() => setIsOpen(false)} />
+  );
+}
+
 function ComingSoon({ title }) {
   return (
     <section className="section">
@@ -64,7 +84,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-
+      <PopupOnNavigation />
       <div
         style={{
           display: 'flex',
@@ -113,9 +133,9 @@ export default function App() {
 />
 
             <Route
-              path="/rpto/student-login"
-              element={<ComingSoon title="Student Login" />}
-            />
+  path="/rpto/student-login"
+  element={<StudentLogin />}
+/>
 
             <Route
   path="/rpto/news"

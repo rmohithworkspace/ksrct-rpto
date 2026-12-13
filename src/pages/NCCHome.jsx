@@ -97,12 +97,11 @@ export default function NCCHome() {
     </div>
 
     <div className="rpto-about-image">
-      {/* Add your drone training image here */}
-      <img
-        src="/images/drone-training.jpg"
-        alt="Drone training at RPTO"
-      />
-    </div>
+  <img
+    src="/images/rpto-logo.png"
+    alt="Remote Pilot Training Organisation Logo"
+  />
+</div>
 
   </div>
 </section>
@@ -173,10 +172,11 @@ export default function NCCHome() {
 
     <div className="rpto-enroll-decoration">
       <div className="rpto-enroll-circle">
-        <span>RPTO</span>
-        <strong>DRONE<br />TRAINING</strong>
-        <small>5 TN AIR SQN TECH NCC</small>
-      </div>
+  <img
+    src="/images/rpto-logo.png"
+    alt="Remote Pilot Training Organisation Logo"
+  />
+</div>
     </div>
   </div>
 </section>

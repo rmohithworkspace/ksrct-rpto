@@ -158,13 +158,13 @@
   height: 340px;
   overflow: hidden;
   border-radius: 4px;
-  background: #f1f1f1;
+  background: #ffffff;
 }
 
 .rpto-about-image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
@@ -279,7 +279,7 @@
 
 .rpto-enroll-section {
   background: #061d49;
-  padding: 65px 0;
+  padding: 25px 0;
   overflow: hidden;
 }
 
@@ -344,18 +344,15 @@
 }
 
 .rpto-enroll-circle {
-  width: 230px;
-  height: 230px;
-  border: 3px solid #ed922f;
-  border-radius: 50%;
+  width: 300px;
+  height: 300px;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
-  gap: 10px;
-  color: #ffffff;
-  box-shadow: 0 0 0 15px rgba(237, 146, 47, 0.10);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
 }
 
 .rpto-enroll-circle span {
@@ -449,7 +446,7 @@
   position: absolute;
   top: 25px;
   left: 8%;
-  right: 8%;
+  right: 28%;
   height: 2px;
   background: #d9e5f5;
 }
@@ -1071,4 +1068,12 @@
   .training-schedule-section .training-schedule-group {
     width: 100% !important;
   }
+}
+.rpto-enroll-circle img {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  display: block;
+  background: transparent;
+  border-radius: 0;
 }

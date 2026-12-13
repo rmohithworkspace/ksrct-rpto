@@ -1,0 +1,196 @@
+
+/* TRAINING SYLLABUS */
+
+.training-syllabus-card {
+  width: 100%;
+  margin: 35px 0;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 5px solid #ed922f;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(6, 29, 73, 0.07);
+  scroll-margin-top: 100px;
+}
+
+.training-syllabus-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 25px;
+  gap: 20px;
+  text-align: center;
+}
+
+.training-syllabus-header > div {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.training-syllabus-header > span {
+  position: absolute;
+  right: 0;
+}
+
+.training-syllabus-header h3 {
+  margin: 0;
+  color: #061d49;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.training-syllabus-header p {
+  margin: 8px 0 0;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.training-syllabus-header > span {
+  flex-shrink: 0;
+  padding: 9px 18px;
+  color: #c87513;
+  background: #fff2e3;
+  border-radius: 25px;
+  font-weight: 700;
+}
+
+.training-day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.training-day-tabs button {
+  padding: 11px 22px;
+  border: 1px solid #0866cc;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0866cc;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.training-day-tabs button:hover,
+.training-day-tabs button.active {
+  background: #0866cc;
+  color: #ffffff;
+}
+
+.training-day-content {
+  margin-top: 22px;
+  padding: 28px;
+  background: #f3f7fc;
+  border-radius: 10px;
+}
+
+.training-day-label {
+  color: #ed922f;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.training-day-content h4 {
+  margin: 12px 0 5px;
+  color: #061d49;
+  font-size: 23px;
+}
+
+.training-day-subtitle {
+  margin: 0 0 22px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.training-day-content ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 19px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.training-day-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #334155;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.training-topic-check {
+  display: none;
+}
+
+.training-day-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.training-day-indicators button {
+  width: 11px;
+  height: 11px;
+  padding: 0;
+  border: 2px solid #cbd5e1;
+  border-radius: 50%;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.training-day-indicators button.active {
+  border-color: #0866cc;
+  background: #0866cc;
+}
+
+@media (max-width: 700px) {
+  .training-syllabus-card {
+    padding: 20px;
+  }
+
+  .training-syllabus-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .training-syllabus-header h3 {
+    font-size: 21px;
+  }
+
+  .training-day-tabs button {
+    flex: 1 1 28%;
+    padding: 10px;
+  }
+
+  .training-day-content {
+    padding: 20px;
+  }
+
+  .training-day-content ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Make all three training categories full-width and stacked */
+
+.training-schedule-section .container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.training-syllabus-card {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 25px 0;
+}

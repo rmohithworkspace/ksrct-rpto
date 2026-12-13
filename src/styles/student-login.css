@@ -1,0 +1,226 @@
+
+.student-login-page {
+  padding: 55px 5%;
+  background: #f4f6fa;
+  font-family: inherit;
+}
+
+.student-login-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  max-width: 1160px;
+  min-height: 565px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(6, 29, 73, 0.09);
+}
+
+/* Left panel */
+
+.student-portal-panel {
+  padding: 55px 50px;
+  color: #ffffff;
+  background: linear-gradient(145deg, #061d49, #142f61);
+}
+
+.student-portal-panel h1 {
+  margin: 0 0 18px;
+  color: #ed922f;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.student-portal-description {
+  margin-bottom: 30px;
+  color: #dce4f1;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.student-portal-benefits {
+  display: grid;
+  gap: 19px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-portal-benefits li {
+  position: relative;
+  padding-left: 32px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.student-portal-benefits li::before {
+  position: absolute;
+  left: 0;
+  color: #ed922f;
+  font-size: 23px;
+  font-weight: 800;
+  content: "✓";
+}
+
+.student-enroll-text {
+  margin-top: 45px;
+  color: #dce4f1;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.student-enroll-text a {
+  color: #ed922f;
+  text-decoration: underline;
+}
+
+/* Right panel */
+
+.student-login-form-panel {
+  padding: 55px 50px;
+}
+
+.student-login-form-panel h2 {
+  margin: 0 0 35px;
+  color: #061d49;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.student-form-group {
+  margin-bottom: 25px;
+}
+
+.student-form-group label {
+  display: block;
+  margin-bottom: 10px;
+  color: #142f61;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.student-form-group label span {
+  color: #ed922f;
+}
+
+.student-form-group input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 60px;
+  padding: 12px 15px;
+  color: #142f61;
+  background: #f9fafc;
+  border: 1px solid #cfd5df;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+}
+
+.student-form-group input:focus {
+  border-color: #142f61;
+  box-shadow: 0 0 0 3px rgba(20, 47, 97, 0.08);
+}
+
+.student-password-wrapper {
+  position: relative;
+}
+
+.student-password-wrapper input {
+  padding-right: 75px;
+}
+
+.student-password-wrapper button {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  padding: 6px;
+  color: #142f61;
+  background: transparent;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.student-login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 5px 0 28px;
+}
+
+.student-remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333333;
+  font-size: 16px;
+}
+
+.student-remember input {
+  width: 19px;
+  height: 19px;
+  accent-color: #142f61;
+}
+
+.student-login-options a {
+  color: #ed922f;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.student-login-options a:hover {
+  text-decoration: underline;
+}
+
+.student-login-button {
+  width: 100%;
+  height: 65px;
+  color: #ffffff;
+  background: #061d49;
+  border: none;
+  border-radius: 6px;
+  font-size: 19px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.student-login-button:hover {
+  background: #142f61;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .student-login-page {
+    padding: 25px 15px;
+  }
+
+  .student-login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .student-portal-panel,
+  .student-login-form-panel {
+    padding: 35px 25px;
+  }
+
+  .student-portal-panel h1 {
+    font-size: 27px;
+  }
+
+  .student-login-form-panel h2 {
+    font-size: 26px;
+  }
+
+  .student-login-options {
+    flex-wrap: wrap;
+  }
+}
