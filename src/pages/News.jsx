@@ -32,15 +32,24 @@ export default function News() {
       
 
       {/* Category Navigation */}
-      <nav className="news-subnav">
-        <div className="container">
-          {newsCategories.map((category) => (
-            <a key={category.id} href={`#${category.id}`}>
-              {category.label}
-            </a>
-          ))}
-        </div>
-      </nav>
+      
+{/* Category Navigation */}
+<nav className="news-subnav">
+  <div className="container news-subnav-container">
+    {newsCategories.map((category, index) => (
+      <React.Fragment key={category.id}>
+        <a href={`#${category.id}`}>
+          {category.label}
+        </a>
+
+        {index !== newsCategories.length - 1 && (
+          <span className="news-subnav-separator">|</span>
+        )}
+      </React.Fragment>
+    ))}
+  </div>
+</nav>
+
 
       {/* Category Introduction */}
       <section className="news-intro-section">

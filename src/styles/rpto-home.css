@@ -1077,3 +1077,103 @@
   background: transparent;
   border-radius: 0;
 }
+
+/* ========================================
+   RPTO HOME - KSRCT HEADING THEME
+======================================== */
+
+/* Main section headings */
+.rpto-home .rpto-section-heading,
+.rpto-home .rpto-why-heading h2,
+.rpto-home .rpto-training-header h2,
+.rpto-home .rpto-license-heading h2 {
+  color: #172033;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Orange secondary heading text */
+.rpto-home .rpto-training-header > span,
+.rpto-home .rpto-license-heading > span {
+  color: #e58b32;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* Remove old blue highlights inside headings */
+.rpto-home .rpto-training-header h2 strong,
+.rpto-home .rpto-license-heading h2 strong {
+  color: #e58b32;
+  font-weight: 600;
+}
+
+/* Supporting descriptions */
+.rpto-home .rpto-why-heading p,
+.rpto-home .rpto-license-heading p {
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* Keep the enrolment banner heading white */
+.rpto-home .rpto-enroll-content h2 {
+  color: #ffffff;
+}
+
+/* Responsive heading sizes */
+@media (max-width: 600px) {
+  .rpto-home .rpto-section-heading,
+  .rpto-home .rpto-why-heading h2,
+  .rpto-home .rpto-training-header h2,
+  .rpto-home .rpto-license-heading h2 {
+    font-size: 23px;
+  }
+}
+
+/* Secondary Navigation - KSRCT Reference Theme */
+
+.rpto-secondary-navigation {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 25px 15px;
+}
+
+.rpto-secondary-navigation .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.rpto-secondary-navigation a {
+  color: #e58b32;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 5px 22px;
+}
+
+.rpto-secondary-navigation a:hover {
+  color: #142f61;
+}
+
+.rpto-nav-separator {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+@media (max-width: 650px) {
+  .rpto-secondary-navigation {
+    padding: 15px 8px;
+  }
+
+  .rpto-secondary-navigation a {
+    padding: 5px 9px;
+    font-size: 14px;
+  }
+}

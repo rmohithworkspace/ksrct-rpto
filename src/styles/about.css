@@ -515,3 +515,48 @@
     padding: 5px;
   }
 }
+
+/* About Page Secondary Navigation - KSRCT Reference Theme */
+
+.about-subnav {
+  background: #ffffff !important;
+  padding: 25px 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.about-subnav-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.about-subnav-container a {
+  color: #e58b32 !important;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 5px 22px;
+}
+
+.about-subnav-container a:hover {
+  color: #142f61 !important;
+}
+
+.about-subnav-separator {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+@media (max-width: 650px) {
+  .about-subnav {
+    padding: 15px 8px;
+  }
+
+  .about-subnav-container a {
+    padding: 5px 9px;
+    font-size: 14px;
+  }
+}

@@ -70,14 +70,27 @@ const courses = [
     <main className="enroll-page">
 
       {/* Secondary Section Navigation */}
+
+{/* Secondary Section Navigation */}
 <nav className="enroll-subnav">
   <div className="container enroll-subnav-container">
-    <a href="#eligibility">Eligibility Criteria</a>
-    <a href="#requirements">Registration Requirements</a>
-    <a href="#courses">Courses & Fees</a>
-    <a href="#courses">Register Now</a>
+    {[
+      ['Eligibility Criteria', 'eligibility'],
+      ['Registration Requirements', 'requirements'],
+      ['Courses & Fees', 'courses'],
+      ['Register Now', 'courses'],
+    ].map(([label, id], index, items) => (
+      <React.Fragment key={label}>
+        <a href={`#${id}`}>{label}</a>
+
+        {index !== items.length - 1 && (
+          <span className="enroll-subnav-separator">|</span>
+        )}
+      </React.Fragment>
+    ))}
   </div>
 </nav>
+
 
 {/* Eligibility Criteria */}
 {/* Eligibility Criteria */}

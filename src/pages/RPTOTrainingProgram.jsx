@@ -59,17 +59,24 @@ export default function TrainingProgram() {
 
   return (
     <main className="training-program-page">
-      <nav className="about-subnav">
-  <div className="container about-subnav-container">
-    {sections.map((section) => (
-      <a key={section.id} href={`#${section.id}`}>
-        {section.label}
-      </a>
+      
+{/* Training Program Secondary Navigation */}
+<nav className="training-subnav">
+  <div className="container training-subnav-container">
+    {sections.map((section, index) => (
+      <React.Fragment key={section.id}>
+        <a href={`#${section.id}`}>
+          {section.label}
+        </a>
+
+        <span className="training-subnav-separator">|</span>
+      </React.Fragment>
     ))}
 
     <a href="/rpto/enroll">Enroll Now</a>
   </div>
 </nav>
+
 
       <section id="course-categories" className="training-courses-section">
       

@@ -17,15 +17,23 @@ export default function About() {
      
 
       {/* Secondary Section Navigation */}
-      <nav className="about-subnav">
-        <div className="container about-subnav-container">
-          {sections.map((section) => (
-            <a key={section.id} href={`#${section.id}`}>
-              {section.label}
-            </a>
-          ))}
-        </div>
-      </nav>
+      
+<nav className="about-subnav">
+  <div className="container about-subnav-container">
+    {sections.map((section, index) => (
+      <React.Fragment key={section.id}>
+        <a href={`#${section.id}`}>
+          {section.label}
+        </a>
+
+        {index !== sections.length - 1 && (
+          <span className="about-subnav-separator">|</span>
+        )}
+      </React.Fragment>
+    ))}
+  </div>
+</nav>
+
 
       <section id="about-rpto" className="about-intro-section about-anchor">
   <div className="container">

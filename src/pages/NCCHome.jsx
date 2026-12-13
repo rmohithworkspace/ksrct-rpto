@@ -39,45 +39,27 @@ export default function NCCHome() {
       {/* RPTO Hero Banner */}
 
       {/* Homepage Section Navigation */}
-      <div
-        style={{
-          background: '#f1f5f9',
-          padding: '14px 20px',
-          borderBottom: '1px solid #e2e8f0',
-        }}
-      >
-        <div
-          className="container"
-          style={{
-            display: 'flex',
-            justifyContent: 'center',
-            flexWrap: 'wrap',
-            gap: '20px',
-          }}
-        >
-          {[
-            ['About RPTO', 'about-rpto'],
-            ['Why Choose Us', 'why-choose-us'],
-            ['Enroll', 'enroll'],
-            ['Training Program', 'training-overview'],
-            ['Why We Get License', 'why-license'],
-            ['Help Desk', 'help-desk'],
-          ].map(([label, id]) => (
-            <a
-              key={id}
-              href={`#${id}`}
-              style={{
-                color: '#123d68',
-                fontWeight: '600',
-                textDecoration: 'none',
-                fontSize: '0.9rem',
-              }}
-            >
-              {label}
-            </a>
-          ))}
-        </div>
-      </div>
+      
+{/* Homepage Section Navigation */}
+<div className="rpto-secondary-navigation">
+  <div className="container">
+    {[
+      ['Profile', 'about-rpto'],
+      ['Why Choose Us', 'why-choose-us'],
+      ['Enroll', 'enroll'],
+      ['Training Program', 'training-overview'],
+      ['Why We Get License', 'why-license'],
+      ['Contact', 'help-desk'],
+    ].map(([label, id], index, items) => (
+      <React.Fragment key={id}>
+        <a href={`#${id}`}>{label}</a>
+        {index !== items.length - 1 && (
+          <span className="rpto-nav-separator">|</span>
+        )}
+      </React.Fragment>
+    ))}
+  </div>
+</div>
 
 
 {/* About RPTO */}
