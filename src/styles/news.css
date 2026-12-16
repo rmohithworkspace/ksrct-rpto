@@ -36,9 +36,7 @@
 /* Secondary Navigation */
 
 .news-subnav {
-  position: sticky;
-  top: 0;
-  z-index: 50;
+  position: relative;
   background: #fff;
   border-bottom: 1px solid #e5e7eb;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
@@ -207,11 +205,15 @@
 /* News Secondary Navigation - Balanced Height */
 
 .news-page .news-subnav {
-  height: auto !important;
-  min-height: 0 !important;
-  padding: 9px 15px !important;
+  height: 78px !important;
+  min-height: 78px !important;
+  box-sizing: border-box;
+  padding: 0 15px !important;
   margin: 0 !important;
-}
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} 
 
 .news-page .news-subnav .news-subnav-container {
   min-height: 0 !important;

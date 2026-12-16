@@ -1,38 +1,51 @@
 
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/training-program.css';
 import '../styles/rpto-home.css';
 import TrainingSchedule from "../components/TrainingSchedule";
+import {
+  GraduationCap,
+  Award,
+  Gamepad2,
+  ShieldCheck
+} from 'lucide-react';
 
 export default function TrainingProgram() {
+  const [activeCategory, setActiveCategory] = useState('small');
   const sections = [
   { label: 'Course Categories', id: 'course-categories' },
   { label: 'Day-wise Syllabus', id: 'day-wise-syllabus' },
   { label: 'Why Choose Our RPTO?', id: 'why-choose-us' },
 ];
-    const features = [
-    {
-      title: 'Professional Drone Training',
-      description:
-        'Structured training to develop the knowledge and practical skills required for remote pilot operations.',
-    },
-    {
-      title: 'Experienced Instructors',
-      description:
-        'Learn under the guidance of qualified instructors and experienced aviation professionals.',
-    },
-    {
-      title: 'Practical Learning',
-      description:
-        'Understand drone operations through practical exposure, demonstrations and structured learning.',
-    },
-    {
-      title: 'NCC Initiative',
-      description:
-        'An initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.',
-    },
-  ];
+    
+const features = [
+  {
+    title: 'Professional Drone Training',
+    description:
+      'Structured training to develop the knowledge and practical skills required for remote pilot operations.',
+    icon: GraduationCap,
+  },
+  {
+    title: 'Experienced Instructors',
+    description:
+      'Learn under the guidance of qualified instructors and experienced aviation professionals.',
+    icon: Award,
+  },
+  {
+    title: 'Practical Learning',
+    description:
+      'Understand drone operations through practical exposure, demonstrations and structured learning.',
+    icon: Gamepad2,
+  },
+  {
+    title: 'NCC Initiative',
+    description:
+      'An initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.',
+    icon: ShieldCheck,
+  },
+];
+
   const courses = [
   {
     title: 'Small Category',
@@ -61,9 +74,10 @@ export default function TrainingProgram() {
     <main className="training-program-page">
       
 {/* Training Program Secondary Navigation */}
+
 <nav className="training-subnav">
   <div className="container training-subnav-container">
-    {sections.map((section, index) => (
+    {sections.map((section) => (
       <React.Fragment key={section.id}>
         <a href={`#${section.id}`}>
           {section.label}
@@ -76,6 +90,7 @@ export default function TrainingProgram() {
     <a href="/rpto/enroll">Enroll Now</a>
   </div>
 </nav>
+
 
 
       <section id="course-categories" className="training-courses-section">
@@ -124,29 +139,65 @@ export default function TrainingProgram() {
       <p>Explore the syllabus for each training category.</p>
     </div>
 
-    {/* SMALL CATEGORY */}
-    <TrainingSchedule
-      id="small-schedule"
-      title="Small Category Training"
-      duration={5}
-      category="small"
-    />
+    
+{/* Training Category Tabs */}
+<div className="training-category-tabs">
+  <button
+    className={activeCategory === 'small' ? 'active' : ''}
+    onClick={() => setActiveCategory('small')}
+  >
+    Small Category
+  </button>
 
-    {/* MEDIUM CATEGORY */}
-    <TrainingSchedule
-      id="medium-schedule"
-      title="Medium Category Training"
-      duration={5}
-      category="medium"
-    />
+  <button
+    className={activeCategory === 'medium' ? 'active' : ''}
+    onClick={() => setActiveCategory('medium')}
+  >
+    Medium Category
+  </button>
 
-    {/* COMBINED CATEGORY */}
-    <TrainingSchedule
-      id="combined-schedule"
-      title="Small + Medium Category Training"
-      duration={7}
-      category="combined"
-    />
+  <button
+    className={activeCategory === 'combined' ? 'active' : ''}
+    onClick={() => setActiveCategory('combined')}
+  >
+    Small + Medium Category
+  </button>
+</div>
+
+{/* Selected Training Schedule */}
+{activeCategory === 'small' && (
+  <TrainingSchedule
+  key={activeCategory}
+    id="small-schedule"
+    title="Small Category Training"
+    duration={5}
+    category="small"
+    showHeader={true}
+  />
+)}
+
+{activeCategory === 'medium' && (
+  <TrainingSchedule
+  key={activeCategory}
+    id="medium-schedule"
+    title="Medium Category Training"
+    duration={5}
+    category="medium"
+    showHeader={true}
+  />
+)}
+
+{activeCategory === 'combined' && (
+  <TrainingSchedule
+  key={activeCategory}
+    id="combined-schedule"
+    title="Small + Medium Category Training"
+    duration={7}
+    category="combined"
+    showHeader={true}
+  />
+)}
+
 
     <div className="training-syllabus-note">
       <strong>Syllabus Reference:</strong> DGCA Drone Training Circular 02 of 2022
@@ -166,8 +217,13 @@ export default function TrainingProgram() {
     <div className="rpto-feature-grid">
       {features.map((feature) => (
         <div className="rpto-feature-card" key={feature.title}>
-          <h3>{feature.title}</h3>
-          <p>{feature.description}</p>
+
+          <div className="rpto-feature-icon">
+  <feature.icon size={34} strokeWidth={1.5} />
+</div>
+
+<h3>{feature.title}</h3>
+<p>{feature.description}</p>
         </div>
       ))}
     </div>

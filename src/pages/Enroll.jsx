@@ -2,6 +2,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/enroll.css';
+import { GraduationCap, FileCheck, AlertCircle } from 'lucide-react';
 
 export default function Enroll() {
     const GOOGLE_FORM_URL = '';
@@ -75,65 +76,80 @@ const courses = [
 <nav className="enroll-subnav">
   <div className="container enroll-subnav-container">
     {[
-      ['Eligibility Criteria', 'eligibility'],
-      ['Registration Requirements', 'requirements'],
-      ['Courses & Fees', 'courses'],
-      ['Register Now', 'courses'],
-    ].map(([label, id], index, items) => (
-      <React.Fragment key={label}>
-        <a href={`#${id}`}>{label}</a>
-
-        {index !== items.length - 1 && (
-          <span className="enroll-subnav-separator">|</span>
-        )}
-      </React.Fragment>
-    ))}
+  ['Eligibility & Requirements', 'eligibility'],
+  ['Courses & Fees', 'courses'],
+  ['Register Now', 'courses'],
+].map(([label, id], index, items) => (
+  <React.Fragment key={label}>
+    <a href={`#${id}`}>{label}</a>
+    {index !== items.length - 1 && (
+      <span className="enroll-subnav-separator">|</span>
+    )}
+  </React.Fragment>
+))}
   </div>
 </nav>
 
 
-{/* Eligibility Criteria */}
-{/* Eligibility Criteria */}
-<section id="eligibility" className="enroll-eligibility-section">
-  <div className="container">
-    <div className="enroll-heading">
-      <h2>Eligibility Criteria</h2>
-      <p>Check the eligibility requirements before applying for RPTO training.</p>
-    </div>
 
-    <div className="enroll-notice">
-      <strong>Eligibility to Apply</strong>
+<section id="eligibility" className="enroll-section">
+  <div className="container">
+    <div className="enroll-requirements-heading">
+      <span>ADMISSION INFORMATION</span>
+      <h2>Eligibility & Registration Requirements</h2>
       <p>
-        Minimum 18 years of age, shall have knowledge of English,
-        and must have passed the 10th class or its equivalent examination.
+        Please ensure that you meet the eligibility criteria
+        and carry all the required documents.
       </p>
     </div>
+
+    <div className="enroll-info-grid">
+      <div className="enroll-info-card">
+        <div className="enroll-info-title">
+          <div className="enroll-info-icon">
+            <GraduationCap size={28} strokeWidth={1.7} />
+          </div>
+          <h3>Eligibility Criteria</h3>
+        </div>
+
+        <ul>
+          <li>Minimum age: 18 years.</li>
+          <li>Basic knowledge of English.</li>
+          <li>Passed 10th standard or equivalent.</li>
+        </ul>
+      </div>
+
+      <div className="enroll-info-card">
+        <div className="enroll-info-title">
+          <div className="enroll-info-icon">
+            <FileCheck size={28} strokeWidth={1.7} />
+          </div>
+          <h3>Required Documents</h3>
+        </div>
+
+        <ul>
+          <li>Passport-size photograph.</li>
+          <li>Aadhaar Card.</li>
+          <li>Any one valid ID proof.</li>
+          <li>10th standard certificate.</li>
+          <li>Higher qualification certificate, if applicable.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div className="enroll-document-notice">
+      <AlertCircle size={22} />
+      <div>
+        <strong>Important Notice</strong>
+        <p>
+          Candidates must bring all the above-mentioned original
+          documents in person at the time of registration and verification.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 
-{/* Requirements */}
-{/* Requirements for Registration */}
-<section id="requirements" className="enroll-requirements-section">
-  <div className="container">
-    <div className="enroll-heading">
-      <h2>Requirements for Registration</h2>
-      <p>Keep the following documents ready before filling out the online application form.</p>
-    </div>
-
-    <div className="enroll-notice">
-      <ul>
-        <li>Passport (Required)</li>
-        <li>Scanned copy of passport-size photograph</li>
-        <li>Scanned copy of Aadhaar ID</li>
-        <li>Scanned copy of ID proof (PAN Card / Voter ID / Driving License)</li>
-        <li>Scanned copy of 10th pass certificate or mark sheet</li>
-        <li>Scanned copy of higher qualification certificate</li>
-        <li>Scanned copy of College ID card (only for student category)</li>
-        <li>Scanned copy of Bonafide certificate (only for student category)</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
       
 {/* Course Selection */}

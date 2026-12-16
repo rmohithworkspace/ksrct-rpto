@@ -45,9 +45,7 @@
 /* Secondary Navigation */
 
 .about-subnav {
-  position: sticky;
-  top: 0;
-  z-index: 50;
+  position: relative;
   background: #ffffff;
   border-bottom: 1px solid #e2e8f0;
   box-shadow: 0 4px 14px rgba(6, 29, 73, 0.08);

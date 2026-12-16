@@ -2,30 +2,42 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/rpto-home.css';
+import {
+  GraduationCap,
+  Award,
+  Gamepad2,
+  ShieldCheck
+} from 'lucide-react';
 
 export default function NCCHome() {
-  const features = [
-    {
-      title: 'Professional Drone Training',
-      description:
-        'Structured training to develop the knowledge and practical skills required for remote pilot operations.',
-    },
-    {
-      title: 'Experienced Instructors',
-      description:
-        'Learn under the guidance of qualified instructors and experienced aviation professionals.',
-    },
-    {
-      title: 'Practical Learning',
-      description:
-        'Understand drone operations through practical exposure, demonstrations and structured learning.',
-    },
-    {
-      title: 'NCC Initiative',
-      description:
-        'An initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.',
-    },
-  ];
+  
+const features = [
+  {
+    title: 'Professional Drone Training',
+    description:
+      'Structured training to develop the knowledge and practical skills required for remote pilot operations.',
+    icon: GraduationCap,
+  },
+  {
+    title: 'Experienced Instructors',
+    description:
+      'Learn under the guidance of qualified instructors and experienced aviation professionals.',
+    icon: Award,
+  },
+  {
+    title: 'Practical Learning',
+    description:
+      'Understand drone operations through practical exposure, demonstrations and structured learning.',
+    icon: Gamepad2,
+  },
+  {
+    title: 'NCC Initiative',
+    description:
+      'An initiative of 5 TN Air Sqn Tech NCC at K.S. Rangasamy College of Technology.',
+    icon: ShieldCheck,
+  },
+];
+
 
   const trainingHighlights = [
     'Introduction to Remotely Piloted Aircraft Systems',
@@ -107,7 +119,12 @@ export default function NCCHome() {
       className="rpto-feature-card"
       key={feature.title}
     >
-      
+      <div className="rpto-feature-icon">
+  <feature.icon
+    size={34}
+    strokeWidth={1.5}
+  />
+</div>
 
       <h3>{feature.title}</h3>
 

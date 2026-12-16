@@ -29,8 +29,14 @@ export default function RPTOEnquiryPopup({ onClose }) {
   };
 
   return (
-    <div className="rpto-popup-overlay">
-      <div className="rpto-popup">
+    <div
+  className="rpto-popup-overlay"
+  onClick={onClose}
+>
+      <div
+  className="rpto-popup"
+  onClick={(event) => event.stopPropagation()}
+>
 
         <button
   type="button"

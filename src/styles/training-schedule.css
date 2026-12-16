@@ -194,3 +194,73 @@
   box-sizing: border-box;
   margin: 25px 0;
 }
+
+/* Training Category Tabs */
+
+.training-category-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  width: 100%;
+  margin: 25px 0 0;
+  border-bottom: 2px solid #e58b32;
+}
+
+.training-category-tabs button {
+  background: #edf2f8;
+  color: #142f61;
+  border: 1px solid #d5deea;
+  border-bottom: none;
+  padding: 15px 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.training-category-tabs button:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.training-category-tabs button:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.training-category-tabs button:hover {
+  background: #dce8f5;
+}
+
+.training-category-tabs button.active {
+  background: #ffffff;
+  color: #e58b32;
+  border-top: 3px solid #e58b32;
+  border-left: 1px solid #d5deea;
+  border-right: 1px solid #d5deea;
+  position: relative;
+  top: 1px;
+}
+
+@media (max-width: 650px) {
+  .training-category-tabs button {
+    font-size: 12px;
+    padding: 12px 5px;
+  }
+}
+
+/* Smooth category switching animation */
+
+.training-syllabus-card {
+  animation: syllabusFadeIn 0.35s ease-in-out;
+}
+
+@keyframes syllabusFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -3,14 +3,17 @@
    RPTO MAIN NAVIGATION
    ========================================= */
 
+
 .main-nav {
   display: block;
   width: 100%;
   background-color: #ffffff;
-  border-bottom: 1px solid #e5e7eb;
-  position: relative;
-  z-index: 100;
+  border-bottom: none;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
+
 
 .nav-container {
   width: 100%;
@@ -206,5 +209,147 @@
   .nav-link {
     padding: 14px 10px;
     font-size: 0.78rem;
+  }
+}
+
+/* =================================
+   RPTO SECONDARY NAVIGATION THEME
+================================= */
+
+main .rpto-secondary-navigation,
+main .training-subnav {
+  position: relative;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0 15px;
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+main .rpto-secondary-navigation .container,
+main .training-subnav-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  min-height: 78px;
+}
+
+main .rpto-secondary-navigation a,
+main .training-subnav-container a {
+  color: #e58b32 !important;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 20px;
+  transition: color 0.2s ease;
+}
+
+main .rpto-secondary-navigation a:hover,
+main .training-subnav-container a:hover {
+  color: #142f61 !important;
+}
+
+main .rpto-nav-separator,
+main .training-subnav-separator {
+  color: #172033;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  main .rpto-secondary-navigation,
+  main .training-subnav {
+    padding: 10px 8px;
+  }
+
+  main .rpto-secondary-navigation .container,
+  main .training-subnav-container {
+    min-height: auto;
+  }
+
+  main .rpto-secondary-navigation a,
+  main .training-subnav-container a {
+    padding: 7px 10px;
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   UNIFIED RPTO SECONDARY NAVIGATION
+===================================== */
+
+.rpto-secondary-navigation,
+.training-subnav,
+.about-subnav,
+.enroll-subnav,
+.news-subnav {
+  height: 78px !important;
+  min-height: 78px !important;
+  box-sizing: border-box;
+  padding: 0 15px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff !important;
+  border-bottom: none !important;
+  position: relative !important;
+}
+
+.rpto-secondary-navigation .container,
+.training-subnav-container,
+.about-subnav-container,
+.enroll-subnav-container,
+.news-subnav-container {
+  width: 100%;
+  max-width: 1400px;
+  height: 100%;
+  min-height: 0 !important;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.rpto-secondary-navigation a,
+.training-subnav-container a,
+.about-subnav-container a,
+.enroll-subnav-container a,
+.news-subnav-container a {
+  color: #e58b32 !important;
+  font-size: 16px !important;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 5px 16px !important;
+  line-height: 1.4;
+}
+
+.rpto-nav-separator,
+.training-subnav-separator,
+.about-subnav-separator,
+.enroll-subnav-separator,
+.news-subnav-separator {
+  color: #172033;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+@media (max-width: 700px) {
+  .rpto-secondary-navigation,
+  .training-subnav,
+  .about-subnav,
+  .enroll-subnav,
+  .news-subnav {
+    height: auto !important;
+    min-height: 78px !important;
+    padding: 8px !important;
   }
 }

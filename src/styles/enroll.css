@@ -486,9 +486,7 @@
 }
 /* Enroll Secondary Navigation */
 .enroll-subnav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
+  position: relative;
   background: #ffffff;
   border-bottom: 1px solid #e2e8f0;
   box-shadow: 0 4px 12px rgba(6, 29, 73, 0.06);
@@ -570,5 +568,140 @@
   .enroll-subnav-container a {
     padding: 5px 9px;
     font-size: 14px;
+  }
+}
+.document-note {
+  margin-top: 18px;
+  padding: 12px 16px;
+  background: #fff4e8;
+  border-left: 4px solid #e58b32;
+  color: #142f61;
+  font-size: 15px;
+  border-radius: 4px;
+}
+
+/* Eligibility and Registration Requirements */
+
+.enroll-requirements-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.enroll-requirements-heading > span {
+  color: #e58b32;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.enroll-requirements-heading h2 {
+  color: #142f61;
+  margin: 10px 0;
+  font-size: 30px;
+}
+
+.enroll-requirements-heading p {
+  color: #64748b;
+  margin: 0;
+}
+
+.enroll-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.enroll-info-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid #e58b32;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 5px 18px rgba(20, 47, 97, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.enroll-info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(20, 47, 97, 0.10);
+}
+
+.enroll-info-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.enroll-info-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #e58b32;
+  background: #fff4e8;
+  border-radius: 10px;
+}
+
+.enroll-info-title h3 {
+  color: #142f61;
+  font-size: 20px;
+  margin: 0;
+}
+
+.enroll-info-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.enroll-info-card li {
+  color: #334155;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.enroll-document-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 18px 22px;
+  color: #142f61;
+  background: #fff4e8;
+  border-left: 4px solid #e58b32;
+  border-radius: 7px;
+}
+
+.enroll-document-notice > svg {
+  color: #d97706;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.enroll-document-notice strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.enroll-document-notice p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+  .enroll-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enroll-requirements-heading h2 {
+    font-size: 24px;
+  }
+
+  .enroll-info-card {
+    padding: 22px;
   }
 }

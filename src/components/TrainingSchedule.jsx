@@ -159,7 +159,8 @@ export default function TrainingSchedule({
   id,
   title,
   duration,
-  category
+  category,
+  showHeader = true
 }) {
   const days = makeDays(category);
   const [activeDay, setActiveDay] = useState(0);
@@ -167,7 +168,8 @@ export default function TrainingSchedule({
   return (
     <div id={id} className="training-syllabus-card">
       
-<div className="training-syllabus-header">
+{showHeader && (
+  <div className="training-syllabus-header">
   <div className="training-syllabus-title">
     <h3>{title}</h3>
 
@@ -187,7 +189,8 @@ export default function TrainingSchedule({
   
 
   <span>{duration} Days</span>
-</div>
+  </div>
+)}
 
 
       <div className="training-day-tabs">

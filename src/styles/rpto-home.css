@@ -1177,3 +1177,23 @@
     font-size: 14px;
   }
 }
+/* RPTO Feature Outline Icons */
+
+.rpto-feature-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #142f61;
+  background: #f1f5fa;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  transition: all 0.3s ease;
+}
+
+.rpto-feature-card:hover .rpto-feature-icon {
+  color: #e58b32;
+  background: #fff4e8;
+  transform: translateY(-3px);
+}
