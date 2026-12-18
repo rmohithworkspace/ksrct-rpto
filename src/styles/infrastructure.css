@@ -1,0 +1,166 @@
+
+/* Infrastructure Page */
+
+.infrastructure-page {
+  background: #ffffff;
+  color: #142f61;
+}
+
+/* Page Introduction */
+
+.infrastructure-intro {
+  text-align: center;
+  padding: 55px 20px 35px;
+  background: #ffffff;
+}
+
+.infrastructure-label {
+  display: block;
+  color: #e58b32;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.infrastructure-intro h1 {
+  color: #142f61;
+  font-size: 34px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.infrastructure-intro p {
+  color: #64748b;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Secondary Navigation */
+
+.infrastructure-subnav {
+  position: relative;
+  background: #ffffff;
+  padding: 15px;
+  border-bottom: 1px solid #edf0f5;
+  z-index: 5;
+}
+
+.infrastructure-subnav-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.infrastructure-subnav a {
+  color: #e58b32;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 16px;
+  transition: color 0.2s ease;
+}
+
+.infrastructure-subnav a:hover {
+  color: #142f61;
+}
+
+.infrastructure-subnav span {
+  color: #172033;
+  font-size: 16px;
+}
+
+/* Infrastructure Gallery */
+
+.infrastructure-gallery {
+  padding-top: 15px;
+  padding-bottom: 55px;
+}
+
+.infrastructure-gallery-section {
+  padding: 35px 0;
+  border-bottom: 1px solid #edf0f5;
+  scroll-margin-top: 100px;
+}
+
+.infrastructure-gallery-section h2 {
+  color: #d28a3c;
+  font-size: 23px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 25px;
+}
+
+.infrastructure-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.infrastructure-gallery-item {
+  margin: 0;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.infrastructure-image-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #e9eef6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.infrastructure-gallery-item p {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 9px 3px 0;
+  text-align: left;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+  .infrastructure-intro {
+    padding: 40px 15px 25px;
+  }
+
+  .infrastructure-intro h1 {
+    font-size: 27px;
+  }
+
+  .infrastructure-subnav-container {
+    gap: 5px;
+  }
+
+  .infrastructure-subnav a {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+
+  .infrastructure-subnav span {
+    display: none;
+  }
+
+  .infrastructure-gallery-section {
+    padding: 25px 0;
+    scroll-margin-top: 85px;
+  }
+
+  .infrastructure-gallery-section h2 {
+    font-size: 20px;
+  }
+
+  .infrastructure-image-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

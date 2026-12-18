@@ -364,29 +364,64 @@
   margin: 0 0 18px;
 }
 
+
+/* Clean Training Curriculum Design */
+
 .enroll-curriculum-list {
-  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
   padding: 0;
   margin: 0;
 }
 
-.enroll-curriculum-list li {
+.enroll-curriculum-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
-  padding: 11px 0;
-  border-bottom: 1px solid #edf0f5;
-  color: #4e5d73;
-  font-size: 13px;
+  padding: 13px 12px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9edf3;
+  border-left: 3px solid #e58b32;
+  transition: background 0.2s ease;
+}
+
+.enroll-curriculum-item:hover {
+  background: #fff9f1;
+}
+
+.enroll-day-label {
+  flex-shrink: 0;
+  min-width: 48px;
+  padding: 4px 7px;
+  text-align: center;
+  color: #bd7020;
+  background: #fff1df;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
   line-height: 1.5;
 }
 
-.enroll-curriculum-number {
-  flex-shrink: 0;
-  color: #ed922f;
-  font-size: 12px;
-  font-weight: 800;
+.enroll-day-description {
+  color: #334155;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 500;
 }
+
+@media (max-width: 480px) {
+  .enroll-curriculum-item {
+    gap: 9px;
+    padding: 11px 8px;
+  }
+
+  .enroll-day-label {
+    min-width: 44px;
+    font-size: 10px;
+  }
+}
+
 
 /* Fee Display */
 
@@ -406,27 +441,27 @@
   gap: 12px;
 }
 
-.enroll-fee-box {
-  background: #f3f6fb;
-  border: 1px solid #e2e9f3;
-  border-radius: 9px;
-  padding: 15px 10px;
+
+/* Course Fee Display */
+
+.enroll-fee-display {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 8px 0 12px;
+  margin: 0;
   text-align: center;
 }
 
-.enroll-fee-box span {
+.enroll-fee-display strong {
   display: block;
-  color: #657187;
-  font-size: 12px;
-  font-weight: 600;
-  margin-bottom: 8px;
+  color: #142f61;
+  font-size: 38px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
 }
 
-.enroll-fee-box strong {
-  color: #0756a4;
-  font-size: 23px;
-  font-weight: 800;
-}
 
 .enroll-fee-note {
   color: #8792a3;
@@ -703,5 +738,93 @@
 
   .enroll-info-card {
     padding: 22px;
+  }
+}
+/* Register Now Section */
+
+.enroll-register-section {
+  padding: 65px 0;
+  background: #f1f4f9;
+}
+
+.enroll-register-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 45px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 22px rgba(20, 47, 97, 0.08);
+  border-left: 5px solid #e58b32;
+}
+
+.enroll-register-content h2 {
+  color: #142f61;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.enroll-register-content p {
+  color: #64748b;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0;
+}
+
+.enroll-register-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.enroll-now-button,
+.enroll-contact-button {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.enroll-now-button {
+  background: #142f61;
+  color: #ffffff;
+}
+
+.enroll-now-button:hover {
+  background: #e58b32;
+  color: #ffffff;
+}
+
+.enroll-contact-button {
+  background: #e9edf4;
+  color: #142f61;
+}
+
+.enroll-contact-button:hover {
+  background: #dce4ef;
+}
+
+.enroll-now-button.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 800px) {
+  .enroll-register-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+  }
+
+  .enroll-register-actions {
+    flex-wrap: wrap;
+  }
+
+  .enroll-register-content h2 {
+    font-size: 24px;
   }
 }

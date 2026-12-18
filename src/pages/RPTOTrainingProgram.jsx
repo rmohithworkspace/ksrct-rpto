@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/training-program.css';
 import '../styles/rpto-home.css';
@@ -13,6 +13,18 @@ import {
 
 export default function TrainingProgram() {
   const [activeCategory, setActiveCategory] = useState('small');
+  const scheduleRef = useRef(null);
+
+const openSchedule = (category) => {
+  setActiveCategory(category);
+
+  setTimeout(() => {
+    scheduleRef.current?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
+  }, 100);
+};
   const sections = [
   { label: 'Course Categories', id: 'course-categories' },
   { label: 'Day-wise Syllabus', id: 'day-wise-syllabus' },
@@ -106,10 +118,20 @@ const features = [
 
           <div className="training-course-grid">
             {courses.map((course) => (
-              <a
-  href={`#${course.scheduleId}`}
+            <button
+  type="button"
   className="training-course-card"
   key={course.title}
+  onClick={() => {
+    const category =
+      course.scheduleId === 'small-schedule'
+        ? 'small'
+        : course.scheduleId === 'medium-schedule'
+        ? 'medium'
+        : 'combined';
+
+    openSchedule(category);
+  }}
 >
   <h3>{course.title}</h3>
 
@@ -122,7 +144,7 @@ const features = [
   <span className="training-course-link">
     View Training Schedule →
   </span>
-</a>
+</button>
             ))}
           </div>
 
@@ -132,7 +154,11 @@ const features = [
       
 
 
-<section id="day-wise-syllabus" className="training-schedule-section">
+<section
+  id="day-wise-syllabus"
+  className="training-schedule-section"
+  ref={scheduleRef}
+>
   <div className="container">
     <div className="training-page-heading">
       <h2>Day-wise Training Schedule</h2>

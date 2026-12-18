@@ -8,6 +8,7 @@ export default function Navbar() {
     { name: 'Training Program', path: '/rpto/training-program' },
     { name: 'Enroll', path: '/rpto/enroll' },
     { name: 'About', path: '/rpto/about' },
+    { name: 'Infrastructure', path: '/rpto/infrastructure' },
     { name: 'Organization Chart', path: '/rpto/organization-chart' },
     { name: 'Student Login', path: '/rpto/student-login' },
     { name: 'News', path: '/rpto/news' },

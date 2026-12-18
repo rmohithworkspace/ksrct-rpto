@@ -78,7 +78,7 @@ const courses = [
     {[
   ['Eligibility & Requirements', 'eligibility'],
   ['Courses & Fees', 'courses'],
-  ['Register Now', 'courses'],
+  ['Register Now', 'register-now'],
 ].map(([label, id], index, items) => (
   <React.Fragment key={label}>
     <a href={`#${id}`}>{label}</a>
@@ -193,21 +193,28 @@ const courses = [
           <div className="enroll-card-body">
             <h4>Training Curriculum</h4>
 
-            <ul className="enroll-curriculum-list">
-              {course.curriculum.map((item, index) => (
-                <li key={index}>
-  <span>{item}</span>
-</li>
-              ))}
-            </ul>
+           <div className="enroll-curriculum-list">
+  {course.curriculum.map((item, index) => {
+    const [day, ...description] = item.split(':');
+
+    return (
+      <div className="enroll-curriculum-item" key={index}>
+        <span className="enroll-day-label">{day}</span>
+        <span className="enroll-day-description">
+          {description.join(':').trim()}
+        </span>
+      </div>
+    );
+  })}
+</div>
 
             {/* Course Fees */}
             <div className="enroll-fee-section">
   <h4>Course Fee</h4>
 
-  <div className="enroll-fee-box">
-    <strong>{course.fees.amount}</strong>
-  </div>
+  <div className="enroll-fee-display">
+  <strong>{course.fees.amount}</strong>
+</div>
 
   <p className="enroll-fee-note">
   18% GST and accommodation charges are additional.
@@ -232,10 +239,44 @@ const courses = [
       ))}
     </div>
 
+    </div>
+</section>
+
+{/* Register Now Section */}
+<section id="register-now" className="enroll-register-section">
+  <div className="container">
+    <div className="enroll-register-content">
+      <div>
+        <span className="enroll-section-label">TAKE THE NEXT STEP</span>
+        <h2>Start Your Career as a Drone Pilot</h2>
+        <p>
+          Ready to begin your drone pilot training?
+          Register now and take the first step towards becoming
+          a certified remote pilot.
+        </p>
+      </div>
+
+      <div className="enroll-register-actions">
+        <a
+          href={GOOGLE_FORM_URL || undefined}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`enroll-now-button ${!GOOGLE_FORM_URL ? 'disabled' : ''}`}
+          onClick={(event) => {
+            if (!GOOGLE_FORM_URL) event.preventDefault();
+          }}
+        >
+          Enroll Now →
+        </a>
+
+        <a href="#help-desk" className="enroll-contact-button">
+          Contact Us
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
-
-    </main>
+</main>
   );
 }

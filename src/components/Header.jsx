@@ -65,15 +65,39 @@ export default function Header() {
           <nav className="ksrct-desktop-nav">
             <ul>
               {collegeLinks.map((item) => (
-                <li key={item}>
-                  <a href="#">
-                    {item}
-                    {item !== 'Home' && (
-                      <span className="ksrct-dropdown-arrow">⌄</span>
-                    )}
-                  </a>
-                </li>
-              ))}
+  <li
+    key={item}
+    className={item === 'Academics' ? 'ksrct-has-dropdown' : ''}
+  >
+    <a href="#">
+      {item}
+      {item !== 'Home' && (
+        <span className="ksrct-dropdown-arrow">⌄</span>
+      )}
+    </a>
+
+    {item === 'Academics' && (
+      <div className="ksrct-dropdown-menu">
+        <div className="ksrct-dropdown-column">
+          <a>Schools</a>
+          <a>Building & Mechanical Science</a>
+          <a>Life Science</a>
+          <a>Electrical Science</a>
+          <a>Computing Sciences</a>
+          <a>Management Studies</a>
+          <a>Science & Humanities</a>
+        </div>
+
+        <div className="ksrct-dropdown-column">
+          <a>Autonomous</a>
+          <a>Examinations</a>
+          <a>Academic Calendar 26-27</a>
+          <a>Annual Reports</a>
+        </div>
+      </div>
+    )}
+  </li>
+))}
             </ul>
           </nav>
 

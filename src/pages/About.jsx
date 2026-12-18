@@ -8,7 +8,6 @@ export default function About() {
     { label: 'Vision & Mission', id: 'vision-mission' },
     { label: 'Achievements', id: 'achievements' },
     { label: 'Public Disclosure', id: 'public-disclosure' },
-    { label: 'Infrastructure', id: 'infrastructure' },
   ];
 
   return (
@@ -115,7 +114,7 @@ export default function About() {
                 <img src="/images/achievement-1.jpg" alt="Achievement 1" />
               </div>
               <div className="about-achievement-content">
-                <span>ACHIEVEMENT 01</span>
+                
                 <h3>Our First Milestone</h3>
                 <p>
                   A brief description of this achievement will be
@@ -130,7 +129,7 @@ export default function About() {
                 <img src="/images/achievement-2.jpg" alt="Achievement 2" />
               </div>
               <div className="about-achievement-content">
-                <span>ACHIEVEMENT 02</span>
+                
                 <h3>Another Proud Moment</h3>
                 <p>
                   Details about this achievement will be added here,
@@ -145,7 +144,7 @@ export default function About() {
                 <img src="/images/achievement-3.jpg" alt="Achievement 3" />
               </div>
               <div className="about-achievement-content">
-                <span>ACHIEVEMENT 03</span>
+                
                 <h3>Continuing Our Journey</h3>
                 <p>
                   This space will describe another significant
@@ -193,74 +192,7 @@ export default function About() {
       </section>
 
       
-<section id="infrastructure" className="about-infrastructure-section about-anchor">
-  <div className="container">
-    <div className="about-section-heading">
-      <span className="about-section-label">OUR FACILITIES</span>
-      <h2>RPTO Infrastructure</h2>
-      <p>
-        Explore the facilities that support our remote pilot training activities.
-      </p>
-    </div>
 
-    <div className="about-infrastructure-list">
-      <article className="about-infrastructure-item">
-        <div className="about-infrastructure-image">
-          <img src="/images/infrastructure-classroom.jpg" alt="RPTO Classroom" />
-        </div>
-        <div className="about-infrastructure-content">
-          <span>01</span>
-          <h3>RPTO Classroom</h3>
-          <p>Details about the RPTO classroom and its learning facilities will be added here.</p>
-        </div>
-      </article>
-
-      <article className="about-infrastructure-item reverse">
-        <div className="about-infrastructure-image">
-          <img src="/images/infrastructure-flying-area.jpg" alt="Drone Flying Area" />
-        </div>
-        <div className="about-infrastructure-content">
-          <span>02</span>
-          <h3>Drone Flying Area</h3>
-          <p>Details about the designated flying area and practical training facilities will be added here.</p>
-        </div>
-      </article>
-
-      <article className="about-infrastructure-item">
-        <div className="about-infrastructure-image">
-          <img src="/images/infrastructure-simulator.jpg" alt="Simulator Training Facility" />
-        </div>
-        <div className="about-infrastructure-content">
-          <span>03</span>
-          <h3>Simulator Training Facility</h3>
-          <p>Details about the simulator facility and training arrangements will be added here.</p>
-        </div>
-      </article>
-
-      <article className="about-infrastructure-item reverse">
-        <div className="about-infrastructure-image">
-          <img src="/images/infrastructure-drone-equipment.jpg" alt="Drone Equipment" />
-        </div>
-        <div className="about-infrastructure-content">
-          <span>04</span>
-          <h3>Drone Equipment</h3>
-          <p>Details about the drones and associated training equipment will be added here.</p>
-        </div>
-      </article>
-
-      <article className="about-infrastructure-item">
-        <div className="about-infrastructure-image">
-          <img src="/images/infrastructure-practical-training.jpg" alt="Practical Training Facility" />
-        </div>
-        <div className="about-infrastructure-content">
-          <span>05</span>
-          <h3>Practical Training Facilities</h3>
-          <p>Details about the practical training facilities will be added here.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
 
 
     </main>

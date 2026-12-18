@@ -11,63 +11,28 @@
   font-family: Arial, sans-serif;
 }
 
+
 /* TOP INFORMATION BAR */
 
 .ksrct-topbar {
   background: #061a3f;
   color: #ffffff;
-  min-height: 30px;
-  font-size: 11px;
+  height: 58px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
 }
 
 .ksrct-topbar-inner {
+  width: 100%;
   max-width: 1500px;
+  height: 100%;
   margin: 0 auto;
-  padding: 6px 20px;
+  padding: 0 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
-}
-
-.ksrct-tnea {
-  white-space: nowrap;
-  font-weight: 600;
-}
-
-.ksrct-tnea strong {
-  color: #e9a94d;
-}
-
-.ksrct-announcement {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.ksrct-new {
-  background: #ed2945;
-  color: #ffffff;
-  padding: 3px 7px;
-  border-radius: 3px;
-  font-size: 9px;
-  font-weight: 700;
-}
-
-.ksrct-socials {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.ksrct-socials a {
-  color: #dce5f5;
-  font-size: 12px;
-  font-weight: bold;
-  text-decoration: none;
 }
 
 /* MAIN WHITE HEADER */
@@ -75,19 +40,21 @@
 .ksrct-main-header {
   background: #ffffff;
   border-bottom: 1px solid #e5e7eb;
-  min-height: 68px;
+  height: 68px;
 }
 
 .ksrct-header-inner {
+  width: 100%;
   max-width: 1500px;
-  min-height: 68px;
-  padding: 8px 20px;
+  height: 72px;
+  padding: 0 0px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
+
 
 /* COLLEGE BRAND */
 
@@ -169,7 +136,7 @@
   gap: 4px;
   padding: 9px 6px;
   color: #555555;
-  font-size: 9px;
+  font-size: 14px;
   text-decoration: none;
   white-space: nowrap;
   transition: color 0.2s ease;
@@ -262,5 +229,61 @@
   .ksrct-logo {
     width: 38px;
     height: 38px;
+  }
+}
+
+/* ACADEMICS DROPDOWN MENU */
+
+.ksrct-desktop-nav li.ksrct-has-dropdown {
+  position: relative;
+}
+
+.ksrct-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 590px;
+  padding: 20px 28px;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 3px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  z-index: 1000;
+}
+
+.ksrct-has-dropdown:hover .ksrct-dropdown-menu,
+.ksrct-has-dropdown:focus-within .ksrct-dropdown-menu {
+  display: grid;
+}
+
+.ksrct-dropdown-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ksrct-dropdown-column a {
+  display: block;
+  padding: 9px 12px;
+  color: #172b4d;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: default;
+}
+
+.ksrct-dropdown-column a:hover {
+  color: #172b4d;
+  background: #f7f8fa;
+}
+
+@media (max-width: 850px) {
+  .ksrct-dropdown-menu {
+    display: none !important;
   }
 }

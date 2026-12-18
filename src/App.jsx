@@ -21,6 +21,9 @@ import OrganizationChart from './pages/OrganizationChart';
 import News from './pages/News';
 import StudentLogin from './pages/StudentLogin';
 import RPTOEnquiryPopup from './components/RPTOEnquiryPopup';
+import Infrastructure from './pages/Infrastructure';
+
+
 
 // Styles
 import './styles/global.css';
@@ -121,6 +124,10 @@ export default function App() {
             <Route
   path="/rpto/enroll"
   element={<Enroll />}
+/>
+<Route
+  path="/rpto/infrastructure"
+  element={<Infrastructure />}
 />
             <Route
   path="/rpto/about"
